@@ -1,5 +1,11 @@
 Welcome to the CrashCollisionSOS.github.io
 
+Our lovely team members!: <br/>
+ 1. Team lead/software: Shalom
+ 2. Hardware design: Alex
+ 3. HTML design: Eric
+ 4. Github: Silas
+
 Purpose:
 
 An emergency response system that automatically calls emergency services in a collision.
