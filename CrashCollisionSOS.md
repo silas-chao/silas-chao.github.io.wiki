@@ -1,6 +1,6 @@
 Welcome to the CrashCollisionSOS.github.io
 
-Purpose
+Purpose:
 
 An emergency response system that automatically calls emergency services in a collision.
 
