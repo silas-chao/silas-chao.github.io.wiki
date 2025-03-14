@@ -9,3 +9,5 @@ An emergency response system that automatically calls emergency services in a co
 ![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.carscoops.com%2F2017%2F10%2Fadmit-it-theres-something-weirdly%2F&psig=AOvVaw03_i9ImxzTklRgRJML6ILH&ust=1741817550879000&source=images&cd=vfe&opi=89978449&ved=0CBAQjRxqFwoTCKjjiJWGg4wDFQAAAAAdAAAAABAE)
 
 Instructions to Use:
+
+Resources Used to Build Product:
