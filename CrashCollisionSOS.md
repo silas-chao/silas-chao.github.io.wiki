@@ -1,5 +1,7 @@
 Welcome to the CrashCollisionSOS.github.io
 
+Purpose
+
 An emergency response system that automatically calls emergency services in a collision.
 
 * This is an enhancement of the Mercedes-Benz e-Call system, known as “Collision:Recon-Analysis-SOS”.
