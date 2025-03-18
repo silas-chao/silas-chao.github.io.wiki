@@ -25,3 +25,4 @@ Instructions to Use:
 Resources Used to Build Product:
 
 Link to Use the App:
+https://github.com/silas-chao/silas-chao.github.io/blob/main/htmlPart/index.html
